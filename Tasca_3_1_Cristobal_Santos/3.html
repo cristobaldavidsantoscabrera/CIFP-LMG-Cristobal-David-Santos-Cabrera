@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicio 3 · Orden alfabético</title>
+</head>
+
+<body>
+
+<h1>Orden alfabético</h1>
+
+<script>
+
+var s1 = prompt("Introduce la primera palabra:");
+var s2 = prompt("Introduce la segunda palabra:");
+
+		if (s1 == null || s2 == null || s1.trim() == "" || s2.trim() == ""){
+			alert("Debes escribir dos palabras.");
+		} else if (s1 <= s2) {
+			alert("El orden alfabético es: " + s1 + ", " + s2);
+		} else {
+			alert("El orden alfabético es: " + s2 + ", " + s1);
+								}
+</script>
+
+<p><a href="3.html">Volver a ejecutar el ejercicio</a></p>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Letra del DNI</title>
+</head>
+
+<body>
+
+<h1>Letra del DNI</h1>
+
+<script>
+
+function letraDni(numero) {
+		var letras = "TRWAGMYFPDXBNJZSQVHLCKET";
+		var residuo = numero % 23;
+		return letras.charAt(residuo);
+			}
+
+var dni = prompt("Introduce el número del DNI sin letra:");
+
+	if (dni == null || !/^[0-9]{1,8}$/.test(dni)) {
+		alert("Escribe entre uno y ocho dígitos.");
+	} else {
+		alert("La letra de tu DNI es " + letraDni(dni));
+						}
+
+</script>
+
+<p><a href="6.html">Volver a ejecutar el ejercicio</a></p>
+
+</body>
+</html>

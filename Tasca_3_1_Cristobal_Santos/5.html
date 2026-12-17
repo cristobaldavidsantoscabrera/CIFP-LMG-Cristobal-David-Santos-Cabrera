@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejercicio 5 · Fecha y hora actuales</title>
+</head>
+
+<body>
+
+<h1>Fecha y hora actuales</h1>
+
+<script>
+	function dia(número) {
+		var dias = [
+			"domingo", "lunes", "martes", "miércoles",
+			"jueves", "viernes", "sábado"
+			];
+		return dias[número - 1];
+				}
+
+	function mes(número) {
+		var meses = [
+			"enero", "febrero", "marzo", "abril",
+			"mayo", "junio", "julio", "agosto",
+			"septiembre", "octubre", "noviembre", "diciembre"
+				];
+		return meses[número - 1];
+				}
+
+        var data = new Date();
+        document.write("Día de la semana: " + dia(data.getDay() + 1) + "<br>");
+        document.write("Día del mes: " + data.getDate() + "<br>");
+        document.write("Mes: " + mes(data.getMonth() + 1) + "<br>");
+        document.write("Año: " + data.getFullYear() + "<br>");
+        document.write("Hora: " + data.getHours() + "<br>");
+        document.write("Minutos: " + data.getMinutes() + "<br>");
+        document.write("Segundos: " + data.getSeconds() + "<br>");
+</script>
+
+<p><a href="5.html">Volver a ejecutar el ejercicio</a></p>
+
+</body>
+
+</html>
